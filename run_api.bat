@@ -1,0 +1,3 @@
+@echo off
+echo Starting AgenticRAG API Server...
+python run_api.py
