@@ -93,7 +93,7 @@ export function Sidebar({
           <div className="space-y-2">
             {/* API Status */}
             <div className="flex items-center justify-between p-2 bg-gray-50 rounded-lg">
-              <span className="text-sm text-gray-600">API Server</span>
+              <span className="text-sm text-gray-600">Backend API Server</span>
               {isCheckingHealth ? (
                 <Loader2 className="w-4 h-4 animate-spin text-gray-400" />
               ) : health?.apiStatus === 'ok' ? (
@@ -111,7 +111,7 @@ export function Sidebar({
 
             {/* Ollama Status */}
             <div className="flex items-center justify-between p-2 bg-gray-50 rounded-lg">
-              <span className="text-sm text-gray-600">Ollama</span>
+              <span className="text-sm text-gray-600">Ollama Web Search</span>
               {isCheckingHealth ? (
                 <Loader2 className="w-4 h-4 animate-spin text-gray-400" />
               ) : health?.ollamaStatus === 'connected' ? (
